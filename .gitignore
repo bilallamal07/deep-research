@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# UV
+.uv/
+uv.lock
+
+# Environment variables - PRIVATE
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude AI
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing files
+test_*.py
+*_test.py
+
+# Gradio
+gradio_cached_examples/
+
+# Private/sensitive
+*.key
+*.pem
+*.log
